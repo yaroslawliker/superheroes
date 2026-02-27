@@ -1,3 +1,6 @@
+## Overview
+This is a web-app about superherous, made as a test task, written on Express.js and React (Typescript).
+
 ## Deploy
 There are 4 simple steps to run the program:
 1. Docker: use `docker compose up` to run minio (image storage) and postgres database.
